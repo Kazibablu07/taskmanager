@@ -1,0 +1,1 @@
+I am learning Git. I understand commits, branches, merging, cloning, fetching and pulling.
